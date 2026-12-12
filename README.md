@@ -1,5 +1,5 @@
 # GuessOrno
-![GuessOrno 首页](docs/screenshot.png)
+
 > 一个完全运行在浏览器本地的概率抽奖实验，以及一个只有 **81 个参数** 的小型 PyTorch 模型。
 >
 > A local-first probability playground with a tiny, fully reproducible PyTorch model.
@@ -14,17 +14,7 @@ GuessOrno 是一个开源的学习项目：它把「带权随机、档位下注�
 
 ---
 
-## 预览
 
-![GuessOrno 首页](docs/screenshot.png)
-
-![启动说明](docs/notice.png)
-
-![开奖结果](docs/result.png)
-
-![十连抽结果](docs/ten-pull.png)
-
----
 
 ## 快速开始
 
