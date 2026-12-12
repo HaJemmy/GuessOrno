@@ -1,5 +1,5 @@
 # GuessOrno
-
+![GuessOrno 首页](docs/screenshot.png)
 > 一个完全运行在浏览器本地的概率抽奖实验，以及一个只有 **81 个参数** 的小型 PyTorch 模型。
 >
 > A local-first probability playground with a tiny, fully reproducible PyTorch model.
